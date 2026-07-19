@@ -2,9 +2,9 @@
 
 | Field | Details |
 |---|---|
-| **Intern ID** | *(fill in your Intern ID here)* |
-| **Full Name** | *(fill in your name here)* |
-| **No. of Weeks** | *(fill in duration, e.g. 4 weeks)* |
+| **Intern ID** | *CITS4431* |
+| **Full Name** | *KEERTHANA I* |
+| **No. of Weeks** | *6 WEEKS* |
 | **Project Name** | Library Management Database |
 | **Project Scope** | Design and implement a relational database to manage a library's books, members, and book issue/return transactions, including automated fine tracking, availability updates via triggers, and reporting queries. |
 
