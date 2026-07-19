@@ -1,0 +1,9 @@
++---------------------------------------+-----------------+---------------+------------------+--------------+
+| title                                 | author_name     | category_name | available_copies | total_copies |
++---------------------------------------+-----------------+---------------+------------------+--------------+
+| Malgudi Days                          | R.K. Narayan    | Fiction       |                5 |            5 |
+| Harry Potter and the Sorcerer's Stone | J.K. Rowling    | Fantasy       |                6 |            8 |
+| Five Point Someone                    | Chetan Bhagat   | Fiction       |                6 |            6 |
+| 1984                                  | George Orwell   | Classic       |                3 |            4 |
+| Murder on the Orient Express          | Agatha Christie | Mystery       |                2 |            3 |
++---------------------------------------+-----------------+---------------+------------------+--------------+
